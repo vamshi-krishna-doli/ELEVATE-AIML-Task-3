@@ -1,0 +1,11 @@
+tensorflow
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+joblib
